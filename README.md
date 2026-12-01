@@ -27,6 +27,7 @@ Open-source tools that bring more devices and data into TAK (ATAK, WinTAK, iTAK,
   <a href="https://github.com/SECT0101/BunnyTAK"><img src="images/bunnytak.png" width="135" alt="BunnyTAK"></a>
   <img src="images/nodered-tak-ps.png" width="135" alt="NodeRED-TAK-PS (private)" title="NodeRED-TAK-PS: private, available to public-safety agencies on request">
   <img src="images/liveu-tak.png" width="135" alt="LiveU-TAK (private)" title="LiveU-TAK: private, available to public-safety agencies on request">
+  <img src="images/cirrus-tak.png" width="135" alt="Cirrus TAK (private)" title="Cirrus TAK: private">
 </p>
 
 ## Projects
@@ -54,6 +55,7 @@ Open-source tools that bring more devices and data into TAK (ATAK, WinTAK, iTAK,
 | [NodeRED-TAK](https://github.com/SECT0101/NodeRED-TAK) | Ready-to-import Node-RED flows that put public data on the TAK map: weather and hazards, FEMA, wildfires, satellites, space weather, Winlink, Meshtastic and CalTopo |
 | NodeRED-TAK-PS *(private, on request)* | Node-RED flows for public-safety TAK servers: TDOT SmartWay and Waze traffic, Tennessee transit (WeGo, MATA, CARTA, KAT, CTS, Rover, Amtrak) and 911 CAD calls. Shared with public-safety agencies and developers on request |
 | LiveU-TAK *(private, on request)* | Node-RED flow: LiveU field units on TAK as live markers, with video links, status, alerts and a settings page. Shared with public-safety agencies and developers on request |
+| Cirrus TAK *(private)* | Cirrus CAD to TAK bridge: live CAD calls and on-duty units on the TAK map for Police, Fire and OEM groups, with priority and status colors, Data Sync missions and field chat |
 
 Downloads are on each project's **Releases** page.
 
