@@ -29,6 +29,7 @@ Open-source tools that bring more devices and data into TAK (ATAK, WinTAK, iTAK,
   <img src="images/liveu-tak.png" width="135" alt="LiveU-TAK (private)" title="LiveU-TAK: private, available to public-safety agencies on request">
   <img src="images/cirrus-tak.png" width="135" alt="Cirrus TAK (private)" title="Cirrus TAK: private">
   <img src="images/tak98.png" width="135" alt="TAK98 (private)" title="TAK98: private, available on request">
+  <img src="images/takxp.png" width="135" alt="TAK XP (private)" title="TAK XP: private, available on request">
   <img src="images/dostak32.png" width="135" alt="DOS TAK 32-bit (private)" title="DOS TAK 32-bit: private, available on request">
   <img src="images/dostak16.png" width="135" alt="DOS TAK 16-bit (private)" title="DOS TAK 16-bit: private, available on request">
 </p>
@@ -60,6 +61,7 @@ Open-source tools that bring more devices and data into TAK (ATAK, WinTAK, iTAK,
 | LiveU-TAK *(private, on request)* | Node-RED flow: LiveU field units on TAK as live markers, with video links, status, alerts and a settings page. Shared with public-safety agencies and developers on request |
 | Cirrus TAK *(private)* | Cirrus CAD to TAK bridge: live CAD calls and on-duty units on the TAK map for Police, Fire and OEM groups, with priority and status colors, Data Sync missions and field chat |
 | TAK98 *(private, on request)* | A TAK client for Windows 98: one small EXE that fits on a floppy, with mesh SA and chat, TAK Server over TLS with channels and certificate enrollment, packet radio through a KISS TNC, USGS topo and imagery maps, online and offline road directions, drawing, navigation and a night mode for vehicle use. Shared on request |
+| TAK XP *(private, on request)* | A TAK client for Windows XP, sister of TAK98, made for touchscreen tablets: tablet mode with quick replies and an on-screen keyboard, a Meshtastic radio on USB, Data Sync missions, photos from data packages, video feeds in VLC and smooth map lines, plus everything TAK98 does. Shared on request |
 | DOS TAK *(private, on request)* | A TAK client for MS-DOS, sister of TAK98: a 32-bit program with a VESA map, TLS, channels and road directions, and a 16-bit text-screen program that runs on any PC from an 8088 up. Mesh, TAK Server and packet radio, both on one floppy. Shared on request |
 
 Downloads are on each project's **Releases** page.
