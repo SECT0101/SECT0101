@@ -70,6 +70,8 @@ Open-source tools that bring more devices and data into TAK (ATAK, WinTAK, iTAK,
 | NodeRED-TAK-PS *(private, on request)* | Node-RED flows for public-safety TAK servers: TDOT SmartWay and Waze traffic, Tennessee transit (WeGo, MATA, CARTA, KAT, CTS, Rover, Amtrak) and 911 CAD calls. Shared with public-safety agencies and developers on request |
 | LiveU-TAK *(private, on request)* | Node-RED flow: LiveU field units on TAK as live markers, with video links, status, alerts and a settings page. Shared with public-safety agencies and developers on request |
 | Cirrus TAK *(private)* | Cirrus CAD to TAK bridge: live CAD calls and on-duty units on the TAK map for Police, Fire and OEM groups, with priority and status colors, Data Sync missions and field chat |
+| CalTopo TAK Bridge *(private)* | Keeps TAK in step with one or more CalTopo or SARTopo maps: markers, lines, areas, assignments, clues and live tracks show up in TAK, and TAK user positions and TAK-drawn items can go back to CalTopo |
+| SARCOP TAK Bridge *(private)* | Brings SARCOP, the search and rescue common operating platform used by US&R teams, into TAK: waypoints, worksites, logistics points, search segments, divisions, tracklogs and the incident area, with a Data Sync mission for each incident |
 | TAK Icons *(private)* | Icon sets for ATAK, WinTAK, iTAK and CloudTAK: a Public Safety set for calls, units with status colors, stations and 911 callers, and the SARCOP search and rescue symbols |
 
 Downloads are on each project's **Releases** page.
