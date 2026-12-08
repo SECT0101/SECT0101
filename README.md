@@ -33,6 +33,7 @@ Open-source tools that bring more devices and data into TAK (ATAK, WinTAK, iTAK,
   <img src="images/liveu-tak.png" width="135" alt="LiveU-TAK (private)" title="LiveU-TAK: private, available to public-safety agencies on request">
   <img src="images/cirrus-tak.png" width="135" alt="Cirrus TAK (private)" title="Cirrus TAK: private">
   <img src="images/tdbm.png" width="135" alt="TDBM (private)" title="TDBM: private">
+  <img src="images/tdcpc.png" width="135" alt="TDCPC and TDCPC Web (private)" title="TDCPC and TDCPC Web: private">
 </p>
 
 ## Projects
@@ -65,6 +66,8 @@ Open-source tools that bring more devices and data into TAK (ATAK, WinTAK, iTAK,
 | LiveU-TAK *(private, on request)* | Node-RED flow: LiveU field units on TAK as live markers, with video links, status, alerts and a settings page. Shared with public-safety agencies and developers on request |
 | Cirrus TAK *(private)* | Cirrus CAD to TAK bridge: live CAD calls and on-duty units on the TAK map for Police, Fire and OEM groups, with priority and status colors, Data Sync missions and field chat |
 | TDBM *(private)* | TAK Database Manager: a web page for TAK Server admins to back up, restore, clean up and fix the TAK Server database without breaking it, with a preview and undo for every change, restores that can be rolled back, users and groups, missions and Data Sync, and health checks |
+| TDCPC *(private)* | TAK Data Connection Package Creator for Windows (XP to 11) and Linux: builds TAK data packages with server connections, certificates, ATAK settings, maps and files, one per person from a list, with iTAK QR codes, a preview and saved profiles |
+| TDCPC Web *(private)* | TAK Data Connection Package Creator Web: the same packages in your browser on your own TAK Server, plus TAK user certificates, groups and role, revocation, and fast onboarding with QR codes, printed cards, a check-in kiosk and incidents |
 
 Downloads are on each project's **Releases** page.
 
