@@ -31,10 +31,10 @@ Open-source tools that bring more devices and data into TAK (ATAK, WinTAK, iTAK,
   <a href="https://github.com/SECT0101/DOSTAK"><img src="images/dostak16.png" width="135" alt="DOS TAK 16-bit"></a>
   <a href="https://github.com/SECT0101/TAKDataConnectionPackageCreator"><img src="images/tdcpc.png" width="135" alt="TAK Data Connection Package Creator"></a>
   <a href="https://github.com/SECT0101/TAKDataConnectionPackageCreatorWeb"><img src="images/tdcpc-web.png" width="135" alt="TAK Data Connection Package Creator Web Edition"></a>
+  <a href="https://github.com/SECT0101/TAKDatabaseManager"><img src="images/tdbm.png" width="135" alt="TAK Database Manager"></a>
   <img src="images/nodered-tak-ps.png" width="135" alt="NodeRED-TAK-PS (private)" title="NodeRED-TAK-PS: private, available to public-safety agencies on request">
   <img src="images/liveu-tak.png" width="135" alt="LiveU-TAK (private)" title="LiveU-TAK: private, available to public-safety agencies on request">
   <img src="images/cirrus-tak.png" width="135" alt="Cirrus TAK (private)" title="Cirrus TAK: private">
-  <img src="images/tdbm.png" width="135" alt="TAK Database Manager (private)" title="TAK Database Manager: private">
 </p>
 
 ## Projects
@@ -65,10 +65,10 @@ Open-source tools that bring more devices and data into TAK (ATAK, WinTAK, iTAK,
 | [DOS TAK](https://github.com/SECT0101/DOSTAK) | A TAK client for MS-DOS, sister of TAK98: a 32-bit program with a VESA map, TLS, channels and road directions, and a 16-bit text-screen program that runs on any PC from an 8088 up. Mesh, TAK Server and packet radio, both on one floppy. |
 | [TAK Data Connection Package Creator](https://github.com/SECT0101/TAKDataConnectionPackageCreator) | Windows (XP to 11) and Linux app that builds TAK data packages with server connections, certificates, ATAK settings, maps and files, one per person from a list, with iTAK QR codes, a preview and saved profiles |
 | [TAK Data Connection Package Creator Web](https://github.com/SECT0101/TAKDataConnectionPackageCreatorWeb) | Web Edition of TAK Data Connection Package Creator: the same packages, built in your browser on your own TAK Server, plus TAK user certificates, groups and role, revocation, and fast onboarding with QR codes, printed cards, a check-in kiosk and incidents |
+| [TAK Database Manager](https://github.com/SECT0101/TAKDatabaseManager) | A web page for TAK Server admins to back up, restore, clean up and fix the TAK Server database without breaking it, with a preview and undo for every change, restores that can be rolled back, users and groups, Data Syncs and data packages, and health checks |
 | NodeRED-TAK-PS *(private, on request)* | Node-RED flows for public-safety TAK servers: TDOT SmartWay and Waze traffic, Tennessee transit (WeGo, MATA, CARTA, KAT, CTS, Rover, Amtrak) and 911 CAD calls. Shared with public-safety agencies and developers on request |
 | LiveU-TAK *(private, on request)* | Node-RED flow: LiveU field units on TAK as live markers, with video links, status, alerts and a settings page. Shared with public-safety agencies and developers on request |
 | Cirrus TAK *(private)* | Cirrus CAD to TAK bridge: live CAD calls and on-duty units on the TAK map for Police, Fire and OEM groups, with priority and status colors, Data Sync missions and field chat |
-| TAK Database Manager *(private)* | A web page for TAK Server admins to back up, restore, clean up and fix the TAK Server database without breaking it, with a preview and undo for every change, restores that can be rolled back, users and groups, missions and Data Sync, and health checks |
 
 Downloads are on each project's **Releases** page.
 
