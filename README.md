@@ -36,6 +36,8 @@ Open-source tools that bring more devices and data into TAK (ATAK, WinTAK, iTAK,
   <img src="images/liveu-tak.png" width="135" alt="LiveU-TAK (private)" title="LiveU-TAK: private, available to public-safety agencies on request">
   <img src="images/cirrus-tak.png" width="135" alt="Cirrus TAK (private)" title="Cirrus TAK: private">
   <img src="images/tak-icons.png" width="135" alt="TAK Icons (private)" title="TAK Icons: private">
+  <img src="images/caltopo-tak.png" width="135" alt="CalTopo TAK Bridge (private)" title="CalTopo TAK Bridge: private">
+  <img src="images/sarcop-tak.png" width="135" alt="SARCOP TAK Bridge (private)" title="SARCOP TAK Bridge: private">
 </p>
 
 ## Projects
