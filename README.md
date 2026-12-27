@@ -15,6 +15,10 @@ Open-source tools that bring more devices and data into TAK (ATAK, WinTAK, iTAK,
   <a href="https://github.com/SECT0101/PagerTAKTheme"><img src="images/tak5.png" width="135" alt="PagerTAKTheme (TAK5)"></a>
   <a href="https://github.com/SECT0101/PagerMeshTheme"><img src="images/mesh5.png" width="135" alt="PagerMeshTheme (MESH.5)"></a>
   <a href="https://github.com/SECT0101/PagerRTTYTheme"><img src="images/phreak5.png" width="135" alt="PagerRTTYTheme (PHREAK.5)"></a>
+  <a href="https://github.com/SECT0101/ClimbThePlanet"><img src="images/climb-the-planet.png" width="135" alt="Climb the Planet"></a>
+  <a href="https://github.com/SECT0101/pwn-the-bunker"><img src="images/pwn-the-bunker.png" width="135" alt="Pwn the Bunker"></a>
+  <a href="https://github.com/SECT0101/root-the-jungle"><img src="images/root-the-jungle.png" width="135" alt="Root the Jungle"></a>
+  <a href="https://github.com/SECT0101/probe-the-skies"><img src="images/probe-the-skies.png" width="135" alt="Probe the Skies"></a>
   <a href="https://github.com/SECT0101/OpenWrt-TAK"><img src="images/openwrt-tak.png" width="135" alt="OpenWrt-TAK"></a>
   <a href="https://github.com/SECT0101/NodeRED-TAK"><img src="images/nodered-tak.png" width="135" alt="NodeRED-TAK"></a>
   <a href="https://github.com/SECT0101/TurtleTAK"><img src="images/turtletak.png" width="135" alt="TurtleTAK"></a>
@@ -61,6 +65,10 @@ Open-source tools that bring more devices and data into TAK (ATAK, WinTAK, iTAK,
 | [PagerTAKTheme](https://github.com/SECT0101/PagerTAKTheme) | TAK5, a tactical coyote-tan theme for the WiFi Pineapple Pager: the TAK.5 shield, Tac-Pine, a TAK THE PLANET! boot finale and matching ringtones |
 | [PagerMeshTheme](https://github.com/SECT0101/PagerMeshTheme) | MESH.5, a LoRa mesh theme in Meshtastic green for the WiFi Pineapple Pager, made to go with PagerMesh: the MESH.5 shield, Tac-Pine as a mesh operator, a MESH THE PLANET! boot finale and matching ringtones |
 | [PagerRTTYTheme](https://github.com/SECT0101/PagerRTTYTheme) | PHREAK.5, an old-school phone phreak theme in payphone blue for the WiFi Pineapple Pager, made to go with PagerRTTY: Tac-Pine in the phone booth, rotary dials, Baudot tape, a PHREAK THE PLANET! boot finale and matching ringtones |
+| [Climb the Planet](https://github.com/SECT0101/ClimbThePlanet) | Game for the Hak5 WiFi Pineapple Pager: an arcade climber with three stages of swinging bridges, channel-hopping pads and deauther drones, and a boss fight on the roof |
+| [Pwn the Bunker](https://github.com/SECT0101/pwn-the-bunker) | Game for the Hak5 WiFi Pineapple Pager: a first-person 3D game with four levels, keycards, secret rooms, robots, drones and a boss fight, in three difficulties |
+| [Root the Jungle](https://github.com/SECT0101/root-the-jungle) | Game for the Hak5 WiFi Pineapple Pager: a side-view jungle game with three levels of vines, gators, tunnels and lava, two boss fights and 15 treasures |
+| [Probe the Skies](https://github.com/SECT0101/probe-the-skies) | Game for the Hak5 WiFi Pineapple Pager: a cockpit-view biplane game with three missions: scouts and balloons, a supply convoy, and an airship with a duel against Evil Twin |
 | [OpenWrt-TAK](https://github.com/SECT0101/OpenWrt-TAK) | `tak-gateway` for OpenWrt routers and Hak5 Pineapples: bridges local TAK multicast to a TAK Server, with a LuCI page |
 | [NodeRED-TAK](https://github.com/SECT0101/NodeRED-TAK) | Ready-to-import Node-RED flows that put public data on the TAK map: weather and hazards, FEMA, wildfires, satellites, space weather, Winlink, Meshtastic and CalTopo |
 | [TAK98](https://github.com/SECT0101/TAK98) | A TAK client for Windows 98: one small EXE that fits on a floppy, with mesh SA and chat, TAK Server over TLS with channels and certificate enrollment, packet radio through a KISS TNC, USGS topo and imagery maps, online and offline road directions, drawing, navigation and a night mode for vehicle use. |
