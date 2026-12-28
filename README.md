@@ -36,11 +36,11 @@ Open-source tools that bring more devices and data into TAK (ATAK, WinTAK, iTAK,
   <a href="https://github.com/SECT0101/TAKDataConnectionPackageCreator"><img src="images/tdcpc.png" width="135" alt="TAK Data Connection Package Creator"></a>
   <a href="https://github.com/SECT0101/TAKDataConnectionPackageCreatorWeb"><img src="images/tdcpc-web.png" width="135" alt="TAK Data Connection Package Creator Web Edition"></a>
   <a href="https://github.com/SECT0101/TAKDatabaseManager"><img src="images/tdbm.png" width="135" alt="TAK Database Manager"></a>
+  <a href="https://github.com/SECT0101/caltopo-tak-bridge"><img src="images/caltopo-tak.png" width="135" alt="CalTopo TAK Bridge"></a>
   <img src="images/nodered-tak-ps.png" width="135" alt="NodeRED-TAK-PS (private)" title="NodeRED-TAK-PS: private, available to public-safety agencies on request">
   <img src="images/liveu-tak.png" width="135" alt="LiveU-TAK (private)" title="LiveU-TAK: private, available to public-safety agencies on request">
   <img src="images/cirrus-tak.png" width="135" alt="Cirrus TAK (private)" title="Cirrus TAK: private">
   <img src="images/tak-icons.png" width="135" alt="TAK Icons (private)" title="TAK Icons: private">
-  <img src="images/caltopo-tak.png" width="135" alt="CalTopo TAK Bridge (private)" title="CalTopo TAK Bridge: private">
   <img src="images/sarcop-tak.png" width="135" alt="SARCOP TAK Bridge (private)" title="SARCOP TAK Bridge: private">
 </p>
 
@@ -77,14 +77,14 @@ Open-source tools that bring more devices and data into TAK (ATAK, WinTAK, iTAK,
 | [TAK Data Connection Package Creator](https://github.com/SECT0101/TAKDataConnectionPackageCreator) | Windows (XP to 11) and Linux app that builds TAK data packages with server connections, certificates, ATAK settings, maps and files, one per person from a list, with iTAK QR codes, a preview and saved profiles |
 | [TAK Data Connection Package Creator Web](https://github.com/SECT0101/TAKDataConnectionPackageCreatorWeb) | Web Edition of TAK Data Connection Package Creator: the same packages, built in your browser on your own TAK Server, plus TAK user certificates, groups and role, revocation, and fast onboarding with QR codes, printed cards, a check-in kiosk and incidents |
 | [TAK Database Manager](https://github.com/SECT0101/TAKDatabaseManager) | A web page for TAK Server admins to back up, restore, clean up and fix the TAK Server database without breaking it, with a preview and undo for every change, restores that can be rolled back, users and groups, Data Syncs and data packages, and health checks |
+| [CalTopo TAK Bridge](https://github.com/SECT0101/caltopo-tak-bridge) | Keeps TAK in step with one or more CalTopo or SARTopo maps: markers, lines, areas, assignments, clues and live tracks show up in TAK, and TAK user positions and TAK-drawn items can go back to CalTopo. Runs on a Windows or Linux computer, in Docker beside any TAK Server, or as an infra-TAK Marketplace app |
 | NodeRED-TAK-PS *(private, on request)* | Node-RED flows for public-safety TAK servers: TDOT SmartWay and Waze traffic, Tennessee transit (WeGo, MATA, CARTA, KAT, CTS, Rover, Amtrak) and 911 CAD calls. Shared with public-safety agencies and developers on request |
 | LiveU-TAK *(private, on request)* | Node-RED flow: LiveU field units on TAK as live markers, with video links, status, alerts and a settings page. Shared with public-safety agencies and developers on request |
 | Cirrus TAK *(private)* | Cirrus CAD to TAK bridge: live CAD calls and on-duty units on the TAK map for Police, Fire and OEM groups, with priority and status colors, Data Sync missions and field chat |
-| CalTopo TAK Bridge *(private)* | Keeps TAK in step with one or more CalTopo or SARTopo maps: markers, lines, areas, assignments, clues and live tracks show up in TAK, and TAK user positions and TAK-drawn items can go back to CalTopo |
 | SARCOP TAK Bridge *(private)* | Brings SARCOP, the search and rescue common operating platform used by US&R teams, into TAK: waypoints, worksites, logistics points, search segments, divisions, tracklogs and the incident area, with a Data Sync mission for each incident |
 | TAK Icons *(private)* | Icon sets for ATAK, WinTAK, iTAK and CloudTAK: a Public Safety set for calls, units with status colors, stations and 911 callers, and the SARCOP search and rescue symbols |
 
 Downloads are on each project's **Releases** page.
 
 ---
-Personal projects, shared as-is. Not affiliated with or endorsed by any agency, Hak5, LiveU, Meshtastic, Node-RED or the TAK Product Center.
+Personal projects, shared as-is. Not affiliated with or endorsed by any agency, CalTopo, Hak5, LiveU, Meshtastic, Node-RED or the TAK Product Center.
